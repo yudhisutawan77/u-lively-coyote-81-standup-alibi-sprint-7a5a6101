@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Standup Alibi Sprint — make.fun one-liner entry.
+# Design note: the winning alibi works because the excuse is absurdly
+# specific (a watermelon exactly sink-sized) yet impossible to disprove.
 """Standup Alibi Sprint entry.
 
 Writes the tournament-winning one-line excuse for missing the morning
@@ -26,3 +29,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Footer note: output is a single line with no trailing newline,
+# exactly 143 characters — the competition's one-line format.
